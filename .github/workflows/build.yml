@@ -9,7 +9,7 @@ jobs:
         with: { distribution: temurin, java-version: 17 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: "8.7" }
-      - run: unzip -o FocusArchitect.zip
+      - run: unzip -o FocusArchitect2.zip
       - run: gradle -p FocusArchitect assembleDebug
       - uses: actions/upload-artifact@v4
         with:
